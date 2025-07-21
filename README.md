@@ -12,3 +12,7 @@ All analysis were done in the provided jupyter notebook files.
 
 ## Remote repository
 All code is hosted in the [OTH Gitlab server](https://git.oth-aw.de/01c5/emi-project/-/tree/main?ref_type=heads)
+
+## Team
+* Anjali Jangalagi
+* Genrry Hernandez
