@@ -22,12 +22,6 @@ merged_df = merged_df.iloc[first_valid_idx:].reset_index(drop=True)
 merged_df["device_timestamp"] = merged_df["device_timestamp"] - merged_df["device_timestamp"].min()
 
 
-# landmarks = {
-#     "Anjali's S21 FE": (1.6, 2.0),
-#     "Galaxy A53 5G": (1.6, 12.0)
-# }
-
-
 # %%
 def generate_true_path(start, n1, n2, n3, n4, n5, n6):
     path = []
@@ -93,7 +87,7 @@ pf = ParticleFilterLocalization(
     landmarks=landmarks,
     process_noise_std=0.01,
     measurement_noise_std=0.01,
-    stride_len=0.55,
+    stride_len=0.56,
     use_map_bounds=True,
     save_images=True,
     output_dir=f"{os.path.dirname(__file__)}/data/output_imgs",
